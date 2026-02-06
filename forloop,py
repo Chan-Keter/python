@@ -1,0 +1,16 @@
+#for loop- for interating through sequence
+#looping through list
+fruits=["oranges","bananas","mangoes"]
+for fruit in fruits:
+    print(fruit)
+#looping through a string
+for x in "hello":
+    print(x)
+#looping through a range
+for z in range(2,6):
+    print(z)
+for s in range(9):
+    print(s)
+#step
+for c in range(20,30,2):
+    print(c)
